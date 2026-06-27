@@ -1,0 +1,20 @@
+{
+  "run": "rgb_p_polar_edge_20260612_120626",
+  "experiment": "rgb_p_polar_edge",
+  "best_val": {
+    "iou": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "mae": 0.47582341730594635,
+    "epoch": 1,
+    "loss": 1.2643353343009949
+  },
+  "test": {
+    "iou": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "mae": 0.4958387017250061
+  }
+}

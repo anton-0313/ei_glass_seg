@@ -1,0 +1,15 @@
+{
+  "data_dir": "/root/autodl-tmp/ei_glass_seg/data",
+  "run_dir": "/root/autodl-tmp/ei_glass_seg/runs_rigorous",
+  "experiment": "full",
+  "epochs": 20,
+  "batch_size": 8,
+  "image_size": 256,
+  "lr": 0.001,
+  "base": 16,
+  "train_count": 1600,
+  "val_count": 400,
+  "test_count": 0,
+  "num_workers": 2,
+  "seed": 42
+}

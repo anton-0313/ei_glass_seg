@@ -1,0 +1,23 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Large datasets
+data/train.zip
+data/test.zip
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Runtime files
+*.pid
+*.tmp
+.DS_Store
+Thumbs.db
+

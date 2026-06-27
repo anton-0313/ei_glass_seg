@@ -1,0 +1,46 @@
+{
+  "train.zip": {
+    "path": "data/train.zip",
+    "exists": true,
+    "bytes": 11992356496,
+    "files": 19243,
+    "folders": {
+      "aolp": 3207,
+      "dolp": 3207,
+      "edge": 3207,
+      "image": 3207,
+      "instances_train.json": 1,
+      "mask": 3207,
+      "reflection": 3207
+    },
+    "samples": {
+      "aolp": "aolp/20210731009156_aolp.tiff",
+      "dolp": "dolp/20210717001004_dolp.tiff",
+      "edge": "edge/20210717001004_edge.png",
+      "image": "image/20210808004041_rgb.tiff",
+      "mask": "mask/20210811002123_mask.png",
+      "reflection": "reflection/20210725010238_reflection.png",
+      "instances_train.json": "instances_train.json"
+    }
+  },
+  "test.zip": {
+    "path": "data/test.zip",
+    "exists": true,
+    "bytes": 4705216920,
+    "files": 5217,
+    "folders": {
+      "aolp": 1304,
+      "dolp": 1304,
+      "image": 1304,
+      "instances_test.json": 1,
+      "mask": 1304
+    },
+    "samples": {
+      "aolp": "aolp/20210717001002_aolp.tiff",
+      "dolp": "dolp/20210717001002_dolp.tiff",
+      "image": "image/20210725003151_rgb.tiff",
+      "mask": "mask/20210717026031_mask.png",
+      "instances_test.json": "instances_test.json"
+    }
+  }
+}
